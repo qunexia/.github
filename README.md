@@ -1,19 +1,34 @@
-<div align="center">
+<p align="center">
   <img src="profile/assets/banner.png" alt="Qunexia Capital History" width="100%">
-</div>
+</p>
 
-Qunexia — Organization Profile
+<p align="center">
+  <a href="https://github.com/qunexia">
+    <img src="https://img.shields.io/badge/GitHub-Organization-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://gitlab.com/qunexia">
+    <img src="https://img.shields.io/badge/GitLab-Engineering-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
+  </a>
+</p>
+
+# Qunexia — Organization Profile
 
 Official GitHub organization profile and brand assets for Qunexia.
 
-Repository contents
+## Repository structure
 
-profile/README.md — organization profile.
+- [`profile/README.md`](profile/README.md) — Public organization profile.
+- [`profile/assets/`](profile/assets/) — Official logos, banners and visual assets.
 
-profile/assets/ — official logos, banners and visual assets.
+## Workspaces
 
-About Qunexia
+| Platform | Purpose | Access |
+| --- | --- | --- |
+| [GitHub](https://github.com/qunexia) | Public presence and documentation | Public |
+| [GitLab](https://gitlab.com/qunexia) | Engineering and research | Private |
 
-Research and engineering in privacy-preserving financial history verification, applied cryptography and zero-knowledge proofs.
+---
 
-Prove your financial history. Preserve your privacy.
+<p align="center">
+  <strong>Prove your financial history. Preserve your privacy.</strong>
+</p>
