@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Stage-Research%20%26%20Development-A855FF?style=for-the-badge" alt="R&D">
-  <img src="https://img.shields.io/badge/Privacy-by%20Design-00B8D9?style=for-the-badge" alt="Privacy">
+  <img src="https://img.shields.io/badge/Stage-RnD-A855FF?style=for-the-badge" alt="R&D">
+  <img src="https://img.shields.io/badge/Privacy-By_Design-14D9B0?style=for-the-badge" alt="Privacy">
   <img src="https://img.shields.io/badge/Zero--Knowledge-Proofs-168BF7?style=for-the-badge" alt="ZK">
 </p>
 
