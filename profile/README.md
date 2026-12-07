@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Stage-RnD-A855FF?style=for-the-badge" alt="R&D">
-  <img src="https://img.shields.io/badge/Privacy-By_Design-14D9B0?style=for-the-badge" alt="Privacy">
-  <img src="https://img.shields.io/badge/Zero--Knowledge-Proofs-168BF7?style=for-the-badge" alt="ZK">
+  <img src="assets/badges/stage.svg" alt="R&D">
+  <img src="assets/badges/privacy.svg" alt="Privacy">
+  <img src="assets/badges/zero-knowledge.svg" alt="ZK">
 </p>
 
 # About Qunexia
@@ -38,7 +38,7 @@ Core development and research are conducted within our private GitLab workspace.
 
 <p align="center">
   <a href="https://gitlab.com/qunexia">
-    <img src="https://img.shields.io/badge/GitLab-Engineering%20%26%20Research-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
+    <img src="assets/badges/gitlab-research.svg" alt="GitLab">
   </a>
 </p>
 

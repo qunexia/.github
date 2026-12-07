@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://github.com/qunexia">
-    <img src="https://img.shields.io/badge/GitHub-Organization-181717?style=for-the-badge&logo=github" alt="GitHub">
+    <img src="profile/assets/badges/github.svg" alt="GitHub">
   </a>
   <a href="https://gitlab.com/qunexia">
-    <img src="https://img.shields.io/badge/GitLab-Engineering-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab">
+    <img src="profile/assets/badges/gitlab.svg" alt="GitLab">
   </a>
-</p>
+</p
 
 # Qunexia — Organization Profile
 
@@ -22,10 +22,10 @@ Official GitHub organization profile and brand assets for Qunexia.
 
 ## Workspaces
 
-| Platform | Purpose | Access |
-| --- | --- | --- |
-| [GitHub](https://github.com/qunexia) | Public presence and documentation | Public |
-| [GitLab](https://gitlab.com/qunexia) | Engineering and research | Private |
+| Platform                             | Purpose                           | Access  |
+| ------------------------------------ | --------------------------------- | ------- |
+| [GitHub](https://github.com/qunexia) | Public presence and documentation | Public  |
+| [GitLab](https://gitlab.com/qunexia) | Engineering and research          | Private |
 
 ---
 
