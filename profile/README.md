@@ -1,9 +1,11 @@
-![Qunexia. Make trust verifiable.](assets/banner-v6.png)
+![Qunexia — Make trust verifiable.](assets/banner-v6.png)
 
 # Qunexia
 
-We explore how Web3 businesses can verify financial information while limiting disclosure of sensitive data.
+**Verifiable Web3 · Make trust verifiable.**
 
-Our research covers financial settlement, policy compliance, performance reporting, and balance history. We compare cryptographic approaches with signed reports and other established verification methods.
+We research and build practical, verifiable and privacy-conscious tools for Web3 businesses.
 
-Qunexia is at the research and discovery stage. Our work explores product hypotheses and experimental methods. A first product has yet to be selected.
+Stage: Research & discovery. No production service, no audited guarantees.
+
+Current research: confidential financial settlement, policy verification, performance verification and capital history. The first product is not yet selected.

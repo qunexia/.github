@@ -1,11 +1,11 @@
-# Qunexia organization profile
+![Qunexia — Make trust verifiable.](profile/assets/banner-v6.png)
 
-The public [Qunexia organization profile](profile/README.md) introduces the project and its current research stage. GitLab is the private workspace for active engineering, discovery, and internal documentation.
+# Qunexia
 
-## Brand assets
+**Verifiable Web3 · Make trust verifiable.**
 
-- [Organization avatar](profile/assets/organization-avatar.png) for the organization settings.
-- [Repository social preview](profile/assets/banner-v6.png) and its [SVG source](profile/assets/banner-v6.svg).
-- Wordmarks for [dark](profile/assets/wordmark-dark.svg) and [light](profile/assets/wordmark-light.svg) backgrounds.
+We research and build practical, verifiable and privacy-conscious tools for Web3 businesses.
 
-The profile displays the v6 artwork. Organization avatars and repository social previews are set separately in GitHub.
+Stage: Research & discovery. No production service, no audited guarantees.
+
+Current research: confidential financial settlement, policy verification, performance verification and capital history. The first product is not yet selected.
