@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
-  <img src="assets/wordmark-light.svg" alt="Qunexia" width="280">
-</picture>
+![Qunexia. Make trust verifiable.](assets/banner.png)
 
 # Qunexia
 
