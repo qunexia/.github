@@ -1,4 +1,4 @@
-![Qunexia. Make trust verifiable.](assets/banner.png)
+![Qunexia. Make trust verifiable.](assets/banner-v6.png)
 
 # Qunexia
 
